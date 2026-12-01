@@ -3,7 +3,6 @@
   "public_source": {
     "source": "FAA annual SDR export",
     "url": "https://external.apic4e.faa.gov/sdrs/retrieve/SDR-2025.csv",
-    "retrieved_at_utc": "2026-11-21T13:56:27.020362+00:00",
     "sha256": "18a846e53f792717a098bcb3539e37b4bef4381f8491eab1674adf02382d0059",
     "bytes": 33187598,
     "content_type": "text/csv",

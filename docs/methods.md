@@ -2,7 +2,7 @@
 
 ## Source and time
 
-The annual FAA CSV was retrieved on 21 November 2026. Its byte-level SHA256 and
+The project uses a frozen copy of the annual FAA CSV. Its byte-level SHA256 and
 retrieval timestamp are in `data/provenance.json`. `scripts/freeze_faa.py` checks
 that hash before selecting factual fields. `gzip` has a fixed timestamp, making
 the compressed extract deterministic. Re-fetching the live FAA URL can produce a
